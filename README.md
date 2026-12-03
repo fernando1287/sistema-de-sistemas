@@ -14,6 +14,7 @@ El Control administrativo viene dentro de la misma app, escondido para los clien
 3. Dentro tienes el panel de control, las demostraciones privadas (5 por categoría), el respaldo y "Salir del modo administrador".
 
 Los datos del administrador se guardan aparte de las cuentas de clientes y nunca se mezclan. La contraseña se revisa en el dispositivo; cuando la app tenga servidor, la revisión del permiso se pasa ahí.
+
 ## Publicación
 
 Se publica con Cloudflare (Worker con archivos estáticos, ver `wrangler.jsonc`) conectado a este repositorio. Cada cambio que se sube aquí se publica solo.
