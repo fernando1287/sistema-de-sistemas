@@ -1,5 +1,26 @@
 SISTEMA DE SISTEMAS — CAMBIOS (revisión con Claude, diciembre 2026)
 
+VERSIÓN 2.2 — MIS HERRAMIENTAS Y MIS MATERIALES EN CARPINTERÍA
+- Los dos módulos quedaron unidos en un solo motor (modulos/inventario/), con los catálogos y
+  las fotos separados del código. Sirve para cualquier oficio sin reprogramar.
+- Errores corregidos de las versiones anteriores:
+  · Mis Herramientas marcaba las 100 herramientas como "No la tengo" desde el inicio; ahora
+    empiezan como "Sin revisar" (no se afirma nada que no hayas revisado).
+  · La ficha de herramientas tenía textos de otra app ("Ej. Godot", "Motor de videojuegos",
+    "Mac, taller, tablet", estados "Instalada / Por aprender"). Ya son de herramientas.
+  · El total de precios mezclaba lo que tienes con lo que te falta comprar; ahora son dos totales.
+  · Mis Herramientas no tenía respaldo; Mis Materiales al importar reemplazaba todo. Ahora los
+    dos exportan e importan con vista previa y sin duplicar.
+  · El archivo de herramientas pesaba 2 MB por las fotos incrustadas; ahora van aparte.
+  · Las fotos propias se guardan en el almacenamiento de imágenes del navegador, para no llenar
+    el espacio de los datos.
+- Nuevo: catálogos por oficio (crear, activar, archivar, importar/exportar), categorías
+  (crear, renombrar, ordenar), fichas archivables, moneda configurable, foto propia separada de
+  la de referencia, números de serie, mantenimiento, stock mínimo con alerta, reservado,
+  movimientos de entrada/salida/ajuste con historial, y migración desde las versiones anteriores.
+- Cada cuenta de cliente y cada demo del administrador tiene su propio inventario.
+- Funciona sin internet (las 200 fotos quedan guardadas en el teléfono).
+
 VERSIÓN 2.1 — UNA SOLA APP
 - El Control administrativo ahora vive dentro de la misma app, en un modo escondido.
   Se abre tocando 5 veces el logo SSB y se protege con tu contraseña (la creas la primera vez).

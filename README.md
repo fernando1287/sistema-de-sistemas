@@ -3,7 +3,12 @@
 Herramientas de trabajo para 201 tipos de negocio, instalable como app (PWA) y con modo sin internet.
 
 - `public/`: la app completa. Es **una sola app** para clientes y para el administrador.
+- `public/modulos/inventario/`: módulos **Mis Herramientas** y **Mis Materiales** (un solo motor para todos los oficios). Ver su `LEEME.md`.
 - `CAMBIOS.txt`: los errores corregidos y las mejoras de esta versión.
+
+## Módulos por oficio
+
+En el sistema de **Carpintería** aparecen los botones **🧰 Mis Herramientas** y **🪵 Mis Materiales** (100 herramientas y 100 materiales con foto). Para dárselos a otro oficio se agrega una línea en `INVENTORY_MODULES` dentro de `public/index.html` y, si hace falta, su catálogo en `modulos/inventario/catalogos/`.
 
 ## Modo administrador
 

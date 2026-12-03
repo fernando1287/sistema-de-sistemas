@@ -1,0 +1,11 @@
+{
+ "schemaVersion": 1,
+ "tipo": "herramientas o materiales",
+ "catalogId": "identificador-del-oficio",
+ "name": "Nombre del oficio",
+ "icon": "🧰",
+ "version": "1",
+ "currency": "USD",
+ "categories": [],
+ "items": []
+}

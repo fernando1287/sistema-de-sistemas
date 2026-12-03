@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1f5fbf">
+<title>Inventario · Sistema de Sistemas</title>
+<link rel="icon" href="../../icons/ssb-192.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="appbar">
+  <button type="button" id="backBtn" class="ghost" hidden>← Volver al sistema</button>
+  <div class="apptitle"><span class="appicon" id="appIcon">🧰</span><div><strong id="appTitle">Mis Herramientas</strong><small id="appBusiness">Inventario del negocio</small></div></div>
+  <div class="appactions"><button type="button" class="ghost" id="adminBtn" title="Catálogos y categorías">⚙<span class="wide"> Catálogos</span></button><button type="button" class="ghost" id="backupBtn" title="Respaldo">⤓<span class="wide"> Respaldo</span></button></div>
+</header>
+<main class="wrap">
+  <div id="migrationBanner" class="banner" hidden></div>
+  <section class="catalogbar">
+    <label for="catalogSelect">Catálogo</label>
+    <select id="catalogSelect"></select>
+    <button type="button" class="primary" id="newItemBtn">＋ Agregar</button>
+  </section>
+  <section class="stats" id="stats" aria-label="Resumen del inventario"></section>
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Buscar por nombre, medida o categoría…" aria-label="Buscar">
+    <select id="categoryFilter" aria-label="Filtrar por categoría"></select>
+    <select id="stateFilter" aria-label="Filtrar por estado"></select>
+  </section>
+  <nav class="chips" id="chips" aria-label="Categorías"></nav>
+  <p class="results" id="results"></p>
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="foot" id="foot"></p>
+</main>
+
+<dialog id="itemDialog" class="sheet">
+  <form id="itemForm" method="dialog">
+    <div class="sheethead"><div><div class="eyebrow">Ficha de inventario</div><h2 id="itemTitle">Ficha</h2></div><button type="button" class="iconbtn" data-close aria-label="Cerrar">×</button></div>
+    <div class="photos">
+      <figure><img id="refPhoto" alt="Foto de referencia"><figcaption>Foto de referencia <a id="refSource" target="_blank" rel="noopener noreferrer" hidden>fuente ↗</a></figcaption></figure>
+      <figure><img id="ownPhoto" alt="Foto propia"><figcaption>Foto propia<span class="photobtns"><button type="button" class="mini" id="ownPhotoBtn">Subir</button><button type="button" class="mini danger" id="ownPhotoDel" hidden>Quitar</button></span></figcaption></figure>
+      <input type="file" id="ownPhotoFile" accept="image/*" hidden>
+    </div>
+    <h3 class="sectionh">Datos del catálogo</h3>
+    <div class="fields">
+      <label class="wide">Nombre<input id="fName" required maxlength="120"></label>
+      <label>Categoría<input id="fCategory" list="categoryList" required maxlength="80"><datalist id="categoryList"></datalist></label>
+      <label>Prioridad<input id="fPriority" type="number" min="1" step="1"></label>
+      <label data-only="materiales">Medidas / presentación<input id="fSize" maxlength="120" placeholder="Ej. 3/4 in × 4 × 8 ft"></label>
+      <label data-only="materiales">Unidad<input id="fUnit" list="unitList" maxlength="40" placeholder="pieza, hoja, galón…"><datalist id="unitList"></datalist></label>
+      <label class="wide" data-only="herramientas">Descripción<textarea id="fDescription" rows="2" placeholder="¿Qué es esta herramienta?"></textarea></label>
+      <label class="wide" data-only="herramientas">¿Para qué sirve?<textarea id="fPurpose" rows="2"></textarea></label>
+    </div>
+    <h3 class="sectionh">Inventario de este negocio</h3>
+    <div class="fields">
+      <div class="wide"><span class="lbl">Estado</span><div class="signals big" id="fSignals"></div></div>
+      <label>Cantidad<input id="fQty" type="number" min="0" step="any" inputmode="decimal" placeholder="Sin registrar"></label>
+      <label><span id="fPriceLabel">Precio</span><input id="fPrice" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Sin registrar"></label>
+      <label data-only="materiales">Stock mínimo (alerta)<input id="fMin" type="number" min="0" step="any" inputmode="decimal" placeholder="Opcional"></label>
+      <label data-only="materiales">Reservado para proyectos<input id="fReserved" type="number" min="0" step="any" inputmode="decimal" placeholder="0"></label>
+      <label>Marca<input id="fBrand" maxlength="120"></label>
+      <label data-only="herramientas">Modelo<input id="fModel" maxlength="120"></label>
+      <label data-only="materiales">Proveedor<input id="fSupplier" maxlength="160"></label>
+      <label data-only="herramientas">Números de serie<input id="fSerials" maxlength="300" placeholder="Separados por coma"></label>
+      <label class="wide">Ubicación<input id="fLocation" maxlength="160" placeholder="Taller, estante, camioneta…"></label>
+      <label class="wide">Notas<textarea id="fNotes" rows="3"></textarea></label>
+    </div>
+    <div data-only="herramientas">
+      <h3 class="sectionh">Componentes y accesorios <button type="button" class="mini" id="addComponent">＋ Agregar</button></h3>
+      <div id="componentList" class="sublist"></div>
+      <h3 class="sectionh">Mantenimiento y reparaciones <button type="button" class="mini" id="addMaintenance">＋ Agregar</button></h3>
+      <div id="maintenanceList" class="sublist"></div>
+    </div>
+    <div data-only="materiales">
+      <h3 class="sectionh">Movimientos de existencias</h3>
+      <div class="movement"><select id="mvType"><option value="in">＋ Entrada (compra)</option><option value="out">− Salida (consumo)</option><option value="set">= Ajuste (conteo)</option></select><input id="mvQty" type="number" min="0" step="any" inputmode="decimal" placeholder="Cantidad"><input id="mvNote" maxlength="120" placeholder="Proyecto o nota"><button type="button" class="mini" id="mvAdd">Registrar</button></div>
+      <div id="movementList" class="sublist"></div>
+    </div>
+    <div class="sheetactions">
+      <button type="button" class="danger" id="archiveBtn">Archivar</button>
+      <span class="flex"></span>
+      <button type="button" class="ghost" data-close>Cancelar</button>
+      <button type="submit" class="primary" id="saveBtn">Guardar</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog id="adminDialog" class="sheet">
+  <div class="sheethead"><div><div class="eyebrow">Administración</div><h2>Catálogos y categorías</h2></div><button type="button" class="iconbtn" data-close aria-label="Cerrar">×</button></div>
+  <p class="help">Activa los catálogos que usa este negocio. Los catálogos nuevos empiezan vacíos; los cambios al catálogo nunca borran tu inventario.</p>
+  <div id="catalogList" class="adminlist"></div>
+  <div class="row"><button type="button" class="primary" id="newCatalogBtn">＋ Nuevo catálogo</button><button type="button" class="ghost" id="importCatalogBtn">Importar catálogo</button><input type="file" id="importCatalogFile" accept="application/json,.json" hidden></div>
+  <h3 class="sectionh">Categorías de <span id="catCatalogName"></span> <button type="button" class="mini" id="newCategoryBtn">＋ Nueva</button></h3>
+  <div id="categoryAdmin" class="adminlist"></div>
+  <h3 class="sectionh">Moneda</h3>
+  <div class="row"><select id="currencySelect"><option>USD</option><option>MXN</option><option>CAD</option><option>EUR</option><option>GTQ</option><option>COP</option></select><span class="help">Se usa para precios y totales de este negocio.</span></div>
+</dialog>
+
+<dialog id="backupDialog" class="sheet">
+  <div class="sheethead"><div><div class="eyebrow">Tus datos</div><h2>Respaldo</h2></div><button type="button" class="iconbtn" data-close aria-label="Cerrar">×</button></div>
+  <p class="help">El respaldo incluye tu inventario, tus catálogos y tus fotos propias. Al importar verás un resumen antes de aplicar; importar el mismo archivo dos veces no duplica nada.</p>
+  <div class="row"><button type="button" class="primary" id="exportBtn">⤓ Descargar respaldo</button><button type="button" class="ghost" id="importBtn">⤒ Importar respaldo</button><input type="file" id="importFile" accept="application/json,.json" hidden></div>
+  <p class="help">También acepta respaldos de las versiones anteriores de Mis Herramientas y Mis Materiales.</p>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

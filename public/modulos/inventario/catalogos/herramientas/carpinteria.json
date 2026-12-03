@@ -1,0 +1,1019 @@
+{
+ "schemaVersion": 1,
+ "tipo": "herramientas",
+ "catalogId": "carpinteria",
+ "name": "Carpintería",
+ "icon": "🪚",
+ "version": "1",
+ "currency": "USD",
+ "categories": [
+  "Indispensables",
+  "Corte y ensamble",
+  "Maquinaria de taller",
+  "Medición y precisión",
+  "Restauración y acabados",
+  "Industrial y tecnología"
+ ],
+ "items": [
+  {
+   "id": "carp-001",
+   "priority": 1,
+   "category": "Indispensables",
+   "name": "Flexómetro",
+   "image": "catalogos/herramientas/fotos/001.jpg",
+   "search": "retractable tape measure tool",
+   "imageSource": "https://www.tecnoferramentas.com.br/trena-3-metros-stanley-30_608/p",
+   "legacyRank": 1
+  },
+  {
+   "id": "carp-002",
+   "priority": 2,
+   "category": "Indispensables",
+   "name": "Taladro inalámbrico",
+   "image": "catalogos/herramientas/fotos/002.jpg",
+   "search": "cordless drill driver power tool",
+   "imageSource": "https://www.electronichardware.com.sg/power-tools/cordless/makita-cordless-driver-drill-df333dsae",
+   "legacyRank": 2
+  },
+  {
+   "id": "carp-003",
+   "priority": 3,
+   "category": "Indispensables",
+   "name": "Sierra circular",
+   "image": "catalogos/herramientas/fotos/003.jpg",
+   "search": "handheld circular saw woodworking",
+   "imageSource": "https://profiagro.hr/shop/cijena/makita-hs6601-rucna-kruzna-pila",
+   "legacyRank": 3
+  },
+  {
+   "id": "carp-004",
+   "priority": 4,
+   "category": "Indispensables",
+   "name": "Escuadra de carpintero",
+   "image": "catalogos/herramientas/fotos/004.jpg",
+   "search": "L shaped carpenter framing square",
+   "imageSource": "https://www.engineersupply.com/Johnson-Level-8-x-12-Professional-Easy-Read-Steel-Carpenter-Square-CS10.aspx?srsltid=AfmBOopyyPUfwxpfVCM1o--kDF9if6_3ucSZh0afx4ht5mZZnwY_XNiy",
+   "legacyRank": 4
+  },
+  {
+   "id": "carp-005",
+   "priority": 5,
+   "category": "Indispensables",
+   "name": "Lápiz de carpintero",
+   "image": "catalogos/herramientas/fotos/005.jpg",
+   "search": "flat carpenter pencil",
+   "imageSource": "https://cahema.pe/lapiz/9790-lapiz-para-carpintero-stanley-47-350-076174473506.html",
+   "legacyRank": 5
+  },
+  {
+   "id": "carp-006",
+   "priority": 6,
+   "category": "Indispensables",
+   "name": "Atornillador de impacto",
+   "image": "catalogos/herramientas/fotos/006.jpg",
+   "search": "cordless impact driver",
+   "imageSource": "https://ritelite.co.uk/product/dewalt-18v-quarter-inch-impact-driver/",
+   "legacyRank": 6
+  },
+  {
+   "id": "carp-007",
+   "priority": 7,
+   "category": "Indispensables",
+   "name": "Martillo de carpintero",
+   "image": "catalogos/herramientas/fotos/007.jpg",
+   "search": "claw hammer",
+   "imageSource": "https://www.bunnings.co.nz/products/tools/hand-tools/hammers-wreckers/hammers",
+   "legacyRank": 7
+  },
+  {
+   "id": "carp-008",
+   "priority": 8,
+   "category": "Indispensables",
+   "name": "Lijadora orbital",
+   "image": "catalogos/herramientas/fotos/008.jpg",
+   "search": "random orbital sander",
+   "imageSource": "https://sbdinsideraccess.stanleyblackanddecker.com/products/dwe6421k/dewalt-random-orbit-sander-5-inch",
+   "legacyRank": 8
+  },
+  {
+   "id": "carp-009",
+   "priority": 9,
+   "category": "Indispensables",
+   "name": "Prensas de sujeción",
+   "image": "catalogos/herramientas/fotos/009.jpg",
+   "search": "quick grip woodworking clamps",
+   "imageSource": "https://k-bygg.se/produkt/snabbtving-quick-change-300mm-irwin/5706915000078",
+   "legacyRank": 9
+  },
+  {
+   "id": "carp-010",
+   "priority": 10,
+   "category": "Indispensables",
+   "name": "Banco de trabajo",
+   "image": "catalogos/herramientas/fotos/010.jpg",
+   "search": "woodworking workbench",
+   "imageSource": "https://www.obi.ch/it/banchi-da-falegname/sjoebergs-banco-falegname-junior-senior-betulla-regolabile-in-altezza-64-86-cm/p/5812714",
+   "legacyRank": 10
+  },
+  {
+   "id": "carp-011",
+   "priority": 11,
+   "category": "Indispensables",
+   "name": "Sierra de mesa",
+   "image": "catalogos/herramientas/fotos/011.jpg",
+   "search": "table saw woodworking",
+   "imageSource": "https://www.kamody.fr/dewalt-dwe7485-scie-a-table-1850w-210mm-19551",
+   "legacyRank": 11
+  },
+  {
+   "id": "carp-012",
+   "priority": 12,
+   "category": "Indispensables",
+   "name": "Sierra ingletadora",
+   "image": "catalogos/herramientas/fotos/012.jpg",
+   "search": "sliding compound miter saw",
+   "imageSource": "https://www.bauhaus.se/kap-gersag-makita-ls0816f-216mm-1200w",
+   "legacyRank": 12
+  },
+  {
+   "id": "carp-013",
+   "priority": 13,
+   "category": "Indispensables",
+   "name": "Lentes de seguridad",
+   "image": "catalogos/herramientas/fotos/013.jpg",
+   "search": "clear safety glasses",
+   "imageSource": "https://safetyglassesusa.com/products/pyramex-endeavor-plus-safety-glasses-with-black-gray-temples-and-clear-anti-fog-lens",
+   "legacyRank": 13
+  },
+  {
+   "id": "carp-014",
+   "priority": 14,
+   "category": "Indispensables",
+   "name": "Respirador contra polvo",
+   "image": "catalogos/herramientas/fotos/014.jpg",
+   "search": "woodworking dust respirator",
+   "imageSource": "https://pixelfy.me/guides/health/best-woodworking-mask/",
+   "legacyRank": 14
+  },
+  {
+   "id": "carp-015",
+   "priority": 15,
+   "category": "Indispensables",
+   "name": "Protectores auditivos",
+   "image": "catalogos/herramientas/fotos/015.jpg",
+   "search": "workshop ear defenders earmuffs",
+   "imageSource": "https://ferosor.cl/ferreteria-agricola/1466-audifono-protector-3m-i-peltor-h510-optime-27-db-orejeras.html",
+   "legacyRank": 15
+  },
+  {
+   "id": "carp-016",
+   "priority": 16,
+   "category": "Indispensables",
+   "name": "Nivel de burbuja",
+   "image": "catalogos/herramientas/fotos/016.jpg",
+   "search": "carpenter spirit level",
+   "imageSource": "https://www.lowes.com/pd/CRAFTSMAN-24-in-Box-Beam-Level/1000594003",
+   "legacyRank": 16
+  },
+  {
+   "id": "carp-017",
+   "priority": 17,
+   "category": "Indispensables",
+   "name": "Brocas para madera",
+   "image": "catalogos/herramientas/fotos/017.jpg",
+   "search": "brad point wood drill bit set",
+   "imageSource": "https://www.bosch-pt.com.au/au/en/pro-wood-brad-point-drill-bit-set-3089816-ocs-ac/",
+   "legacyRank": 17
+  },
+  {
+   "id": "carp-018",
+   "priority": 18,
+   "category": "Indispensables",
+   "name": "Puntas para atornillar",
+   "image": "catalogos/herramientas/fotos/018.jpg",
+   "search": "screwdriver bit set",
+   "imageSource": "https://clarkstool.com/products/milwaukee-48-32-4010-shockwave-impact-duty%E2%84%A2-54pc-driver-bit-set",
+   "legacyRank": 18
+  },
+  {
+   "id": "carp-019",
+   "priority": 19,
+   "category": "Indispensables",
+   "name": "Sierra caladora",
+   "image": "catalogos/herramientas/fotos/019.jpg",
+   "search": "electric jigsaw woodworking",
+   "imageSource": "https://www.ebay.com/itm/166949948181",
+   "legacyRank": 19
+  },
+  {
+   "id": "carp-020",
+   "priority": 20,
+   "category": "Indispensables",
+   "name": "Aspiradora de taller",
+   "image": "catalogos/herramientas/fotos/020.jpg",
+   "search": "wet dry shop vacuum",
+   "imageSource": "https://www.webstaurantstore.com/shop-vac-9700506-55-gallon-3-0-peak-hp-two-stage-wet-dry-drum-vacuum-with-tool-kit/1729700506.html",
+   "legacyRank": 20
+  },
+  {
+   "id": "carp-021",
+   "priority": 21,
+   "category": "Corte y ensamble",
+   "name": "Router para madera",
+   "image": "catalogos/herramientas/fotos/021.jpg",
+   "search": "handheld plunge router woodworking",
+   "imageSource": "https://wenproducts.com/collections/routers",
+   "legacyRank": 21
+  },
+  {
+   "id": "carp-022",
+   "priority": 22,
+   "category": "Corte y ensamble",
+   "name": "Fresas para router",
+   "image": "catalogos/herramientas/fotos/022.jpg",
+   "search": "woodworking router bit set",
+   "imageSource": "https://www.leroymerlin.fr/produits/jeu-de-12-fraises-bois-6-35-mm-cle-carbure-de-qualite-outils-pour-rainurer-et-profiler-compatibles-defonceuses-1-4-97156653.html",
+   "legacyRank": 22
+  },
+  {
+   "id": "carp-023",
+   "priority": 23,
+   "category": "Corte y ensamble",
+   "name": "Pistola clavadora",
+   "image": "catalogos/herramientas/fotos/023.jpg",
+   "search": "pneumatic brad nailer",
+   "imageSource": "https://pontmasson.com/fr/cloueuse-de-finition-pneumatique-a-bandes-metabo-hpt-5-8-a-2-calibre-18-37815180",
+   "legacyRank": 23
+  },
+  {
+   "id": "carp-024",
+   "priority": 24,
+   "category": "Corte y ensamble",
+   "name": "Compresor de aire",
+   "image": "catalogos/herramientas/fotos/024.jpg",
+   "search": "portable air compressor tank",
+   "imageSource": "https://www.nailgundepot.com/metabo-hpt",
+   "legacyRank": 24
+  },
+  {
+   "id": "carp-025",
+   "priority": 25,
+   "category": "Corte y ensamble",
+   "name": "Serrucho manual",
+   "image": "catalogos/herramientas/fotos/025.jpg",
+   "search": "woodworking hand saw",
+   "imageSource": "https://toolwork.cl/products/serrucho-kendo-carpintero-30404-550-mm",
+   "legacyRank": 25
+  },
+  {
+   "id": "carp-026",
+   "priority": 26,
+   "category": "Corte y ensamble",
+   "name": "Formones",
+   "image": "catalogos/herramientas/fotos/026.jpg",
+   "search": "woodworking chisel set",
+   "imageSource": "https://jahaguitars.com/products/coffret-de-ciseaux-a-bois-narex-profi",
+   "legacyRank": 26
+  },
+  {
+   "id": "carp-027",
+   "priority": 27,
+   "category": "Corte y ensamble",
+   "name": "Cúter o navaja",
+   "image": "catalogos/herramientas/fotos/027.jpg",
+   "search": "retractable utility knife",
+   "imageSource": "https://www.acmetools.com/stanley-retractable-utility-knife-stht10479/076174104790.html",
+   "legacyRank": 27
+  },
+  {
+   "id": "carp-028",
+   "priority": 28,
+   "category": "Corte y ensamble",
+   "name": "Guía de tornillos ocultos",
+   "image": "catalogos/herramientas/fotos/028.jpg",
+   "search": "pocket hole jig woodworking",
+   "imageSource": "https://www.kregtool.com/shop/pocket-hole-joinery/pocket-hole-jigs/kreg-pocket-hole-jig-k4/K4.html",
+   "legacyRank": 28
+  },
+  {
+   "id": "carp-029",
+   "priority": 29,
+   "category": "Corte y ensamble",
+   "name": "Grapadora neumática",
+   "image": "catalogos/herramientas/fotos/029.jpg",
+   "search": "pneumatic upholstery staple gun",
+   "imageSource": "https://kamsintools.com/collections/upholstery-stapler",
+   "legacyRank": 29
+  },
+  {
+   "id": "carp-030",
+   "priority": 30,
+   "category": "Corte y ensamble",
+   "name": "Cepillo eléctrico",
+   "image": "catalogos/herramientas/fotos/030.jpg",
+   "search": "handheld electric wood planer",
+   "imageSource": "https://www.canadiantire.ca/en/pdp/bosch-6a-planer-3-1-4-in-0547037p.html",
+   "legacyRank": 30
+  },
+  {
+   "id": "carp-031",
+   "priority": 31,
+   "category": "Corte y ensamble",
+   "name": "Multiherramienta oscilante",
+   "image": "catalogos/herramientas/fotos/031.jpg",
+   "search": "oscillating multi tool",
+   "imageSource": "https://www.ebay.co.uk/itm/384530236645",
+   "legacyRank": 31
+  },
+  {
+   "id": "carp-032",
+   "priority": 32,
+   "category": "Corte y ensamble",
+   "name": "Sierra reciprocante",
+   "image": "catalogos/herramientas/fotos/032.jpg",
+   "search": "reciprocating saw",
+   "imageSource": "https://www.totaltools.com.au/brands/makita/power-tool-accessories/reciprocating-saws",
+   "legacyRank": 32
+  },
+  {
+   "id": "carp-033",
+   "priority": 33,
+   "category": "Corte y ensamble",
+   "name": "Lijadora de banda",
+   "image": "catalogos/herramientas/fotos/033.jpg",
+   "search": "handheld belt sander",
+   "imageSource": "https://www.blackanddecker.com/products/ds321",
+   "legacyRank": 33
+  },
+  {
+   "id": "carp-034",
+   "priority": 34,
+   "category": "Corte y ensamble",
+   "name": "Cepillo manual",
+   "image": "catalogos/herramientas/fotos/034.jpg",
+   "search": "woodworking hand plane",
+   "imageSource": "https://www.highlandwoodworking.com/collections/all-lie-nielsen",
+   "legacyRank": 34
+  },
+  {
+   "id": "carp-035",
+   "priority": 35,
+   "category": "Corte y ensamble",
+   "name": "Mazo de goma",
+   "image": "catalogos/herramientas/fotos/035.jpg",
+   "search": "rubber mallet",
+   "imageSource": "https://www.lambfell.com/products/premier-rubber-mallet-2-5lb-black",
+   "legacyRank": 35
+  },
+  {
+   "id": "carp-036",
+   "priority": 36,
+   "category": "Corte y ensamble",
+   "name": "Prensa de esquina",
+   "image": "catalogos/herramientas/fotos/036.jpg",
+   "search": "90 degree woodworking corner clamp",
+   "imageSource": "https://www.woodworkingshop.com/product/ac00040/",
+   "legacyRank": 36
+  },
+  {
+   "id": "carp-037",
+   "priority": 37,
+   "category": "Corte y ensamble",
+   "name": "Prensas largas",
+   "image": "catalogos/herramientas/fotos/037.jpg",
+   "search": "long bar clamps woodworking",
+   "imageSource": "https://woodartsupply.com/products/woodworking-clamps-acosea-4-pack-36-inch-long-bar-clamps-heavy-duty-adjustable-and-release-quickly-wood-clamps-throat-depth-2-5-inch-clamps-force-600-lbs",
+   "legacyRank": 37
+  },
+  {
+   "id": "carp-038",
+   "priority": 38,
+   "category": "Corte y ensamble",
+   "name": "Brocas avellanadoras",
+   "image": "catalogos/herramientas/fotos/038.jpg",
+   "search": "wood countersink drill bits",
+   "imageSource": "https://www.ebay.com/itm/317732077691",
+   "legacyRank": 38
+  },
+  {
+   "id": "carp-039",
+   "priority": 39,
+   "category": "Corte y ensamble",
+   "name": "Guía de corte recto",
+   "image": "catalogos/herramientas/fotos/039.jpg",
+   "search": "circular saw straight edge cutting guide",
+   "imageSource": "https://www.kregtool.com/shop/cutting/circular-saw-cutting/straight-edge-guide/KMA4500.html",
+   "legacyRank": 39
+  },
+  {
+   "id": "carp-040",
+   "priority": 40,
+   "category": "Corte y ensamble",
+   "name": "Engalletadora",
+   "image": "catalogos/herramientas/fotos/040.jpg",
+   "search": "biscuit joiner woodworking",
+   "imageSource": "https://npower.com.vn/collections/may-ghep-mong-makita",
+   "legacyRank": 40
+  },
+  {
+   "id": "carp-041",
+   "priority": 41,
+   "category": "Maquinaria de taller",
+   "name": "Cepilladora de espesor",
+   "image": "catalogos/herramientas/fotos/041.jpg",
+   "search": "benchtop thickness planer",
+   "imageSource": "https://www.vevor.mx/cepilladora-de-madera-c_10104/cepilladora-de-espesor-vevor-velocidad-unica-cepilladora-de-mesa-de-trabajo-de-13-de-ancho-dos-cuchillas-motor-potente-de-15-amperios-y-1800-w-mesa-de-alimentacion-extendida-de-12-bajo-nivel-de-ruido-para-la-eliminacion-de-materiales-de-madera-blanda-y-dura-p_010804691478",
+   "legacyRank": 41
+  },
+  {
+   "id": "carp-042",
+   "priority": 42,
+   "category": "Maquinaria de taller",
+   "name": "Canteadora",
+   "image": "catalogos/herramientas/fotos/042.jpg",
+   "search": "woodworking jointer machine",
+   "imageSource": "https://ballewsaw.com/machinery/jointers/",
+   "legacyRank": 42
+  },
+  {
+   "id": "carp-043",
+   "priority": 43,
+   "category": "Maquinaria de taller",
+   "name": "Sierra de cinta",
+   "image": "catalogos/herramientas/fotos/043.jpg",
+   "search": "vertical woodworking bandsaw",
+   "imageSource": "https://www.powermatic.com/pm1800b-18-bandsaw-5hp-1ph-230v",
+   "legacyRank": 43
+  },
+  {
+   "id": "carp-044",
+   "priority": 44,
+   "category": "Maquinaria de taller",
+   "name": "Taladro de columna",
+   "image": "catalogos/herramientas/fotos/044.jpg",
+   "search": "drill press woodworking",
+   "imageSource": "https://sansujyuku.com/product/grizzly-t-7-5-amp-12-speed-bench-drill-press-t33901/",
+   "legacyRank": 44
+  },
+  {
+   "id": "carp-045",
+   "priority": 45,
+   "category": "Maquinaria de taller",
+   "name": "Mesa para router",
+   "image": "catalogos/herramientas/fotos/045.jpg",
+   "search": "woodworking router table",
+   "imageSource": "https://www.boschtools.com/us/en/products/ra1181-2610007635",
+   "legacyRank": 45
+  },
+  {
+   "id": "carp-046",
+   "priority": 46,
+   "category": "Maquinaria de taller",
+   "name": "Colector de polvo",
+   "image": "catalogos/herramientas/fotos/046.jpg",
+   "search": "woodworking dust collector machine",
+   "imageSource": "https://wenproducts.com/products/1500-cfm-16-amp-5-micron-woodworking-dust-collector-with-50-gallon-collection-bag-and-mobile-base",
+   "legacyRank": 46
+  },
+  {
+   "id": "carp-047",
+   "priority": 47,
+   "category": "Maquinaria de taller",
+   "name": "Sierra de inmersión",
+   "image": "catalogos/herramientas/fotos/047.jpg",
+   "search": "plunge track saw guide rail",
+   "imageSource": "https://www.popularmechanics.com/home/tools/g38028271/best-track-saws/",
+   "legacyRank": 47
+  },
+  {
+   "id": "carp-048",
+   "priority": 48,
+   "category": "Maquinaria de taller",
+   "name": "Lijadora de disco y banda",
+   "image": "catalogos/herramientas/fotos/048.jpg",
+   "search": "stationary belt disc sander",
+   "imageSource": "https://toom.de/p/stand-band-tellerschleifer-tc-us-380-380-watt/1752458",
+   "legacyRank": 48
+  },
+  {
+   "id": "carp-049",
+   "priority": 49,
+   "category": "Maquinaria de taller",
+   "name": "Lijadora de tambor",
+   "image": "catalogos/herramientas/fotos/049.jpg",
+   "search": "drum sander woodworking",
+   "imageSource": "https://www.grizzly.com/products/grizzly-16-2-hp-drum-sander-w-rubber-conveyor/g1079r",
+   "legacyRank": 49
+  },
+  {
+   "id": "carp-050",
+   "priority": 50,
+   "category": "Maquinaria de taller",
+   "name": "Torno para madera",
+   "image": "catalogos/herramientas/fotos/050.jpg",
+   "search": "woodturning lathe machine",
+   "imageSource": "https://holzmann-machines.eu/en/wood-lathe-holzmann-d460-230v-c499",
+   "legacyRank": 50
+  },
+  {
+   "id": "carp-051",
+   "priority": 51,
+   "category": "Maquinaria de taller",
+   "name": "Mortajadora",
+   "image": "catalogos/herramientas/fotos/051.jpg",
+   "search": "hollow chisel mortiser woodworking",
+   "imageSource": "https://www.vevor.com/bench-mortiser-c_10132/mortise-machine-hollow-chisel-mortise-with-chisel-bit-set-for-woodworking-chisel-p_010263648195",
+   "legacyRank": 51
+  },
+  {
+   "id": "carp-052",
+   "priority": 52,
+   "category": "Maquinaria de taller",
+   "name": "Ensambladora de espigas",
+   "image": "catalogos/herramientas/fotos/052.jpg",
+   "search": "floating tenon domino joiner",
+   "imageSource": "https://www.woodcraft.com/blogs/shop-knowledge-guides/do-more-with-domino",
+   "legacyRank": 52
+  },
+  {
+   "id": "carp-053",
+   "priority": 53,
+   "category": "Maquinaria de taller",
+   "name": "Lijadora de husillo",
+   "image": "catalogos/herramientas/fotos/053.jpg",
+   "search": "oscillating spindle sander",
+   "imageSource": "https://wenproducts.com/products/wen-at6535-3-and-a-half-amp-oscillating-spindle-sander-with-extra-large-beveling-table-top-manufacturer-refurbished",
+   "legacyRank": 53
+  },
+  {
+   "id": "carp-054",
+   "priority": 54,
+   "category": "Maquinaria de taller",
+   "name": "Sierra de marquetería",
+   "image": "catalogos/herramientas/fotos/054.jpg",
+   "search": "woodworking scroll saw",
+   "imageSource": "https://sansujyuku.com/product/craftsman-18-in-1-3-amp-variable-corded-scroll-saw-cmxesax69434604/",
+   "legacyRank": 54
+  },
+  {
+   "id": "carp-055",
+   "priority": 55,
+   "category": "Maquinaria de taller",
+   "name": "Soporte de rodillos",
+   "image": "catalogos/herramientas/fotos/055.jpg",
+   "search": "woodworking roller support stand",
+   "imageSource": "https://www.atlas-machinery.com/toughbuilt/tb-s200/",
+   "legacyRank": 55
+  },
+  {
+   "id": "carp-056",
+   "priority": 56,
+   "category": "Maquinaria de taller",
+   "name": "Prensa de banco",
+   "image": "catalogos/herramientas/fotos/056.jpg",
+   "search": "woodworking bench vise",
+   "imageSource": "https://www.drapertools.com/product/45234/quick-release-woodworking-bench-vice-175mm/",
+   "legacyRank": 56
+  },
+  {
+   "id": "carp-057",
+   "priority": 57,
+   "category": "Maquinaria de taller",
+   "name": "Afiladora",
+   "image": "catalogos/herramientas/fotos/057.jpg",
+   "search": "wet stone sharpening machine woodworking",
+   "imageSource": "https://www.midwesttechnology.com/tormek-t-4-original-sharpener-8/",
+   "legacyRank": 57
+  },
+  {
+   "id": "carp-058",
+   "priority": 58,
+   "category": "Maquinaria de taller",
+   "name": "Esmeril de banco",
+   "image": "catalogos/herramientas/fotos/058.jpg",
+   "search": "double wheel bench grinder",
+   "imageSource": "https://www.bosch-pt.com.ph/ph/en/double-wheeled-bench-grinders-213929-ocs-c/",
+   "legacyRank": 58
+  },
+  {
+   "id": "carp-059",
+   "priority": 59,
+   "category": "Maquinaria de taller",
+   "name": "Mesa de ensamblaje",
+   "image": "catalogos/herramientas/fotos/059.jpg",
+   "search": "woodworking assembly table",
+   "imageSource": "https://craftedworkshop.com/blog/ultimate-t-track-assembly-outfeed-table-with-systainer-storage-how-to-build-woodworking",
+   "legacyRank": 59
+  },
+  {
+   "id": "carp-060",
+   "priority": 60,
+   "category": "Maquinaria de taller",
+   "name": "Sierra de brazo radial",
+   "image": "catalogos/herramientas/fotos/060.jpg",
+   "search": "radial arm saw woodworking",
+   "imageSource": "https://highlandautomate.com/products/omga-radial-900-7-18-inch-radial-arm-saw",
+   "legacyRank": 60
+  },
+  {
+   "id": "carp-061",
+   "priority": 61,
+   "category": "Medición y precisión",
+   "name": "Escuadra combinada",
+   "image": "catalogos/herramientas/fotos/061.jpg",
+   "search": "combination square ruler",
+   "imageSource": "https://www.jrv.com/products/stanley-stanley-combination-square-12-me-bl-46-028",
+   "legacyRank": 61
+  },
+  {
+   "id": "carp-062",
+   "priority": 62,
+   "category": "Medición y precisión",
+   "name": "Medidor láser",
+   "image": "catalogos/herramientas/fotos/062.jpg",
+   "search": "laser distance meter",
+   "imageSource": "https://www.totaltools.com.au/227387-bosch-40m-laser-distance-measurer-glm-40-12-06010729k1",
+   "legacyRank": 62
+  },
+  {
+   "id": "carp-063",
+   "priority": 63,
+   "category": "Medición y precisión",
+   "name": "Nivel láser",
+   "image": "catalogos/herramientas/fotos/063.jpg",
+   "search": "cross line laser level",
+   "imageSource": "https://www.homedepot.com/p/317091374",
+   "legacyRank": 63
+  },
+  {
+   "id": "carp-064",
+   "priority": 64,
+   "category": "Medición y precisión",
+   "name": "Calibrador digital",
+   "image": "catalogos/herramientas/fotos/064.jpg",
+   "search": "digital vernier caliper",
+   "imageSource": "https://www.sealey.co.uk/premier-stainless-steel-digital-vernier-caliper-0-150mm-0-6-ak9621ev/",
+   "legacyRank": 64
+  },
+  {
+   "id": "carp-065",
+   "priority": 65,
+   "category": "Medición y precisión",
+   "name": "Medidor de ángulos",
+   "image": "catalogos/herramientas/fotos/065.jpg",
+   "search": "digital angle finder ruler",
+   "imageSource": "https://www.homedepot.com/p/309454904",
+   "legacyRank": 65
+  },
+  {
+   "id": "carp-066",
+   "priority": 66,
+   "category": "Medición y precisión",
+   "name": "Regla metálica",
+   "image": "catalogos/herramientas/fotos/066.jpg",
+   "search": "steel ruler tool",
+   "imageSource": "https://avextoolshop.co.za/steel-ruler-300mm/",
+   "legacyRank": 66
+  },
+  {
+   "id": "carp-067",
+   "priority": 67,
+   "category": "Medición y precisión",
+   "name": "Falsa escuadra",
+   "image": "catalogos/herramientas/fotos/067.jpg",
+   "search": "sliding t bevel angle gauge",
+   "imageSource": "https://hardwickandsons.com/products/vogel-sliding-t-bevel-gauge",
+   "legacyRank": 67
+  },
+  {
+   "id": "carp-068",
+   "priority": 68,
+   "category": "Medición y precisión",
+   "name": "Gramil",
+   "image": "catalogos/herramientas/fotos/068.jpg",
+   "search": "woodworking marking gauge",
+   "imageSource": "https://www.rapidonline.com/draper-64440-carpenters-marking-gauge-86-3712",
+   "legacyRank": 68
+  },
+  {
+   "id": "carp-069",
+   "priority": 69,
+   "category": "Medición y precisión",
+   "name": "Compás de trazado",
+   "image": "catalogos/herramientas/fotos/069.jpg",
+   "search": "woodworking drawing compass tool",
+   "imageSource": "https://www.walmart.com/ip/Minkissy-1Pcs-Precision-Pencil-Compasses-for-Woodworking-and-Contour-Marking-5-9-1-6in/16747269831?conditionGroupCode=1&selectedOfferId=5E535680A7FB34339E5613E621E588D8&selectedSellerId=101495757&wmlspartner=wlpa",
+   "legacyRank": 69
+  },
+  {
+   "id": "carp-070",
+   "priority": 70,
+   "category": "Medición y precisión",
+   "name": "Medidor de humedad",
+   "image": "catalogos/herramientas/fotos/070.jpg",
+   "search": "digital wood moisture meter",
+   "imageSource": "https://supplymaster.store/products/ingco-digital-wood-moisture-meter-hetwm01",
+   "legacyRank": 70
+  },
+  {
+   "id": "carp-071",
+   "priority": 71,
+   "category": "Medición y precisión",
+   "name": "Copiador de perfiles",
+   "image": "catalogos/herramientas/fotos/071.jpg",
+   "search": "contour gauge profile duplicator",
+   "imageSource": "https://bigamart.com/product/contour-gauge-duplicator-profile-measuring-tool-plastic-woodworking-shape-tracing-template-contour-copy-duplicator-circular-frame-profile-gauge-ruled-8/",
+   "legacyRank": 71
+  },
+  {
+   "id": "carp-072",
+   "priority": 72,
+   "category": "Medición y precisión",
+   "name": "Detector de montantes",
+   "image": "catalogos/herramientas/fotos/072.jpg",
+   "search": "wall stud finder tool",
+   "imageSource": "https://www.zircon.com/products/studsensor-l50",
+   "legacyRank": 72
+  },
+  {
+   "id": "carp-073",
+   "priority": 73,
+   "category": "Medición y precisión",
+   "name": "Guía para bisagras",
+   "image": "catalogos/herramientas/fotos/073.jpg",
+   "search": "concealed hinge drilling jig",
+   "imageSource": "https://hometosight.com/best-concealed-hinge-jig/",
+   "legacyRank": 73
+  },
+  {
+   "id": "carp-074",
+   "priority": 74,
+   "category": "Medición y precisión",
+   "name": "Plantilla para manijas",
+   "image": "catalogos/herramientas/fotos/074.jpg",
+   "search": "cabinet hardware handle drilling jig",
+   "imageSource": "https://www.touchhandles.com.au/products/handle-drilling-jig",
+   "legacyRank": 74
+  },
+  {
+   "id": "carp-075",
+   "priority": 75,
+   "category": "Medición y precisión",
+   "name": "Guía para espigas",
+   "image": "catalogos/herramientas/fotos/075.jpg",
+   "search": "self centering doweling jig",
+   "imageSource": "https://woodartsupply.com/products/daydoor-self-centering-doweling-jig-adjustable-width-dowel-jig-for-straight-holes-biscuit-joiner-set-with-6-bushings-and-3-drill-bitsred",
+   "legacyRank": 75
+  },
+  {
+   "id": "carp-076",
+   "priority": 76,
+   "category": "Restauración y acabados",
+   "name": "Pistola de pintura",
+   "image": "catalogos/herramientas/fotos/076.jpg",
+   "search": "HVLP gravity feed paint spray gun",
+   "imageSource": "https://www.elferretero.com.mx/Carrito/Producto.aspx?NumeroProducto=12128",
+   "legacyRank": 76
+  },
+  {
+   "id": "carp-077",
+   "priority": 77,
+   "category": "Restauración y acabados",
+   "name": "Pistola de calor",
+   "image": "catalogos/herramientas/fotos/077.jpg",
+   "search": "electric heat gun",
+   "imageSource": "https://blinkit.com/prn/black%2Bdecker-corded-electric-heat-gun-%281800-w%2C-orange-%26-black%29/prid/547112",
+   "legacyRank": 77
+  },
+  {
+   "id": "carp-078",
+   "priority": 78,
+   "category": "Restauración y acabados",
+   "name": "Raspador para madera",
+   "image": "catalogos/herramientas/fotos/078.jpg",
+   "search": "woodworking cabinet scraper",
+   "imageSource": "https://www.rockler.com/bahco-cabinet-scraper-6-l-x-2-1-2-w-x-03-d",
+   "legacyRank": 78
+  },
+  {
+   "id": "carp-079",
+   "priority": 79,
+   "category": "Restauración y acabados",
+   "name": "Espátulas",
+   "image": "catalogos/herramientas/fotos/079.jpg",
+   "search": "putty knife set",
+   "imageSource": "https://www.homedepot.com/p/335959406",
+   "legacyRank": 79
+  },
+  {
+   "id": "carp-080",
+   "priority": 80,
+   "category": "Restauración y acabados",
+   "name": "Pulidora eléctrica",
+   "image": "catalogos/herramientas/fotos/080.jpg",
+   "search": "electric polishing machine",
+   "imageSource": "https://www.conrad.com/en/f/einhell-machine-polisher-1734339.html",
+   "legacyRank": 80
+  },
+  {
+   "id": "carp-081",
+   "priority": 81,
+   "category": "Restauración y acabados",
+   "name": "Brochas para acabados",
+   "image": "catalogos/herramientas/fotos/081.jpg",
+   "search": "wood varnish paint brushes",
+   "imageSource": "https://artreq.co.uk/products/pab-pure-bristle-flat-varnish-brush",
+   "legacyRank": 81
+  },
+  {
+   "id": "carp-082",
+   "priority": 82,
+   "category": "Restauración y acabados",
+   "name": "Rodillos para barniz",
+   "image": "catalogos/herramientas/fotos/082.jpg",
+   "search": "small foam paint rollers",
+   "imageSource": "https://shopee.com.br/Kit-3-Rolos-de-Espuma-Para-Pintura-5-9-15cm-Rolinho-de-Espuma-para-Alvenaria-Azulejos-Madeira-e-Metais-i.434299455.22993853619",
+   "legacyRank": 82
+  },
+  {
+   "id": "carp-083",
+   "priority": 83,
+   "category": "Restauración y acabados",
+   "name": "Pistola de silicón",
+   "image": "catalogos/herramientas/fotos/083.jpg",
+   "search": "manual caulking gun",
+   "imageSource": "https://www.bricodepot.es/v/pistolas-para-silicona",
+   "legacyRank": 83
+  },
+  {
+   "id": "carp-084",
+   "priority": 84,
+   "category": "Restauración y acabados",
+   "name": "Extractor de clavos",
+   "image": "catalogos/herramientas/fotos/084.jpg",
+   "search": "carpenter nail puller cats paw",
+   "imageSource": "https://www.unitisonline.com/stanley-11-nail-puller-cats-paw",
+   "legacyRank": 84
+  },
+  {
+   "id": "carp-085",
+   "priority": 85,
+   "category": "Restauración y acabados",
+   "name": "Extractores de grapas",
+   "image": "catalogos/herramientas/fotos/085.jpg",
+   "search": "upholstery staple remover pliers",
+   "imageSource": "https://www.fourniturestapissier.com/f-pince-arrache-agrafe-osborne-600-400080.html",
+   "legacyRank": 85
+  },
+  {
+   "id": "carp-086",
+   "priority": 86,
+   "category": "Restauración y acabados",
+   "name": "Lima para madera",
+   "image": "catalogos/herramientas/fotos/086.jpg",
+   "search": "fine tooth wood file hand tool",
+   "imageSource": "https://sankyo-tools.co.jp/search/item.html?cd=342884",
+   "legacyRank": 86
+  },
+  {
+   "id": "carp-087",
+   "priority": 87,
+   "category": "Restauración y acabados",
+   "name": "Escofina",
+   "image": "catalogos/herramientas/fotos/087.jpg",
+   "search": "coarse woodworking rasp",
+   "imageSource": "https://contenido.bellota.co/catalogo",
+   "legacyRank": 87
+  },
+  {
+   "id": "carp-088",
+   "priority": 88,
+   "category": "Restauración y acabados",
+   "name": "Cabina de pintura",
+   "image": "catalogos/herramientas/fotos/088.jpg",
+   "search": "furniture spray paint booth ventilation",
+   "imageSource": "https://tianshenghb.en.made-in-china.com/product/raDYGuoPshcb/China-Wooden-Painting-Room-Furniture-Paint-Used-Water-Rain-Curtain-Spray-Booths.html",
+   "legacyRank": 88
+  },
+  {
+   "id": "carp-089",
+   "priority": 89,
+   "category": "Restauración y acabados",
+   "name": "Luz de inspección",
+   "image": "catalogos/herramientas/fotos/089.jpg",
+   "search": "portable LED surface inspection work light",
+   "imageSource": "https://www.toucantools.co.uk/jcb_palm_rechargeable_1000_lumen_inspection_work_light-jcb-wl-palm.html",
+   "legacyRank": 89
+  },
+  {
+   "id": "carp-090",
+   "priority": 90,
+   "category": "Restauración y acabados",
+   "name": "Pistola de aire",
+   "image": "catalogos/herramientas/fotos/090.jpg",
+   "search": "pneumatic compressed air blow gun",
+   "imageSource": "https://www.prodavnicaalata.rs/proizvodjaci/profiair/pistolji-za-izduvavanje/",
+   "legacyRank": 90
+  },
+  {
+   "id": "carp-091",
+   "priority": 91,
+   "category": "Industrial y tecnología",
+   "name": "Router CNC",
+   "image": "catalogos/herramientas/fotos/091.jpg",
+   "search": "industrial CNC router woodworking",
+   "imageSource": "https://sa.made-in-china.com/co_signcnc/product_Woodworking-CNC-Machine-2000-4000mm-Big-Working-Size-Of-A2-2040-Wood-CNC-Machinery-With-Servo-Motor-Vacuum-Table-Air-Cooling-Spindle_ysiugeyysg.html",
+   "legacyRank": 91
+  },
+  {
+   "id": "carp-092",
+   "priority": 92,
+   "category": "Industrial y tecnología",
+   "name": "Enchapadora de cantos",
+   "image": "catalogos/herramientas/fotos/092.jpg",
+   "search": "automatic woodworking edge banding machine",
+   "imageSource": "https://yingsimachinery.en.made-in-china.com/product/VdYtmJrETIRM/China-Felder-Model-Dez550f-Edge-Bander-for-European-Market.html",
+   "legacyRank": 92
+  },
+  {
+   "id": "carp-093",
+   "priority": 93,
+   "category": "Industrial y tecnología",
+   "name": "Sierra vertical de paneles",
+   "image": "catalogos/herramientas/fotos/093.jpg",
+   "search": "vertical panel saw woodworking",
+   "imageSource": "https://capitalwoodsmachinery.com/products/vertical-panel-saw-svp-950",
+   "legacyRank": 93
+  },
+  {
+   "id": "carp-094",
+   "priority": 94,
+   "category": "Industrial y tecnología",
+   "name": "Grabadora láser",
+   "image": "catalogos/herramientas/fotos/094.jpg",
+   "search": "enclosed CO2 laser engraving machine",
+   "imageSource": "https://alliancesls.com/laser-engraving-equipment/",
+   "legacyRank": 94
+  },
+  {
+   "id": "carp-095",
+   "priority": 95,
+   "category": "Industrial y tecnología",
+   "name": "Escopleadora industrial",
+   "image": "catalogos/herramientas/fotos/095.jpg",
+   "search": "industrial horizontal slot mortiser",
+   "imageSource": "https://www.gdxequip.com/robland-lbm-horizontal-slot-mortiser/",
+   "legacyRank": 95
+  },
+  {
+   "id": "carp-096",
+   "priority": 96,
+   "category": "Industrial y tecnología",
+   "name": "Perforadora múltiple",
+   "image": "catalogos/herramientas/fotos/096.jpg",
+   "search": "multi spindle cabinet boring machine",
+   "imageSource": "https://landmarktools.com/collections/boring-machines",
+   "legacyRank": 96
+  },
+  {
+   "id": "carp-097",
+   "priority": 97,
+   "category": "Industrial y tecnología",
+   "name": "Prensa de vacío",
+   "image": "catalogos/herramientas/fotos/097.jpg",
+   "search": "woodworking vacuum membrane press",
+   "imageSource": "https://www.directindustry.com/pt/prod/ormamacchine-spa/product-193297-2011118.html",
+   "legacyRank": 97
+  },
+  {
+   "id": "carp-098",
+   "priority": 98,
+   "category": "Industrial y tecnología",
+   "name": "Lijadora industrial",
+   "image": "catalogos/herramientas/fotos/098.jpg",
+   "search": "wide belt woodworking sander",
+   "imageSource": "https://www.grizzly.com/products/grizzly-51-30-hp-3-phase-extreme-series-wide-belt-sander/g0411",
+   "legacyRank": 98
+  },
+  {
+   "id": "carp-099",
+   "priority": 99,
+   "category": "Industrial y tecnología",
+   "name": "Sierra escuadradora",
+   "image": "catalogos/herramientas/fotos/099.jpg",
+   "search": "sliding table panel saw",
+   "imageSource": "https://zhongdingmachinery.en.made-in-china.com/product/zOuANmxcggWb/China-Altendorf-Structure-High-Precison-Panel-Saw-with-Digital-Display-and-Electrical-Lifting.html",
+   "legacyRank": 99
+  },
+  {
+   "id": "carp-100",
+   "priority": 100,
+   "category": "Industrial y tecnología",
+   "name": "Computadora con CAD/CAM",
+   "image": "catalogos/herramientas/fotos/100.jpg",
+   "search": "desktop computer woodworking CAD CAM design",
+   "imageSource": "https://www.manualslib.com/answers/4437137/dell-precision-t3610-usb-ports-and-types.html",
+   "legacyRank": 100
+  }
+ ]
+}
