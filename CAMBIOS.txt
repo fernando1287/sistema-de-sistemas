@@ -1,4 +1,15 @@
-SISTEMA DE SISTEMAS — CAMBIOS DE ESTA VERSIÓN (revisión con Claude, diciembre 2026)
+SISTEMA DE SISTEMAS — CAMBIOS (revisión con Claude, diciembre 2026)
+
+VERSIÓN 2.1 — UNA SOLA APP
+- El Control administrativo ahora vive dentro de la misma app, en un modo escondido.
+  Se abre tocando 5 veces el logo SSB y se protege con tu contraseña (la creas la primera vez).
+- Una sola dirección, una sola app instalada y un solo código: cada mejora sirve para clientes
+  y administrador al mismo tiempo.
+- Los datos del administrador (demos) y los de cada cuenta de cliente se guardan por separado.
+- Si olvidas la contraseña, se puede reiniciar; eso borra solo las demos del administrador
+  en ese dispositivo.
+
+VERSIÓN 2.0
 
 ERRORES CORREGIDOS (las dos apps)
 - La app solo funcionaba si se publicaba en la raíz del dominio. Todas las rutas (iconos, logos,

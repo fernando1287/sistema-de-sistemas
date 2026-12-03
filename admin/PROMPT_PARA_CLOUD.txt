@@ -1,7 +1,0 @@
-PROMPT PARA CLOUD — CONTROL ADMINISTRATIVO SSB
-
-Convierte el contenido de la carpeta app en una aplicación web instalable PWA, conservando el diseño, textos en español y las funciones existentes. La pantalla inicial debe ser Control administrativo. El botón “Abrir experiencia de cliente” debe abrir el catálogo completo de Sistema de Sistemas y mantener el recorrido visual de cliente. Conserva el control discreto para volver al panel, la lista de ejemplos privados y el límite de cinco demostraciones por categoría.
-
-Mantén esta aplicación separada de la app de clientes. No combines sus datos ni su almacenamiento. Las demostraciones deben seguir siendo privadas y guardarse en el espacio del operador. Aún no agregues una pantalla de correo o contraseña: el propietario pidió dejar el acceso interno de la app abierto temporalmente; más adelante indicará cuándo configurar esa autenticación. Mantén el sitio de administrador protegido por permisos privados al desplegar. No inventes credenciales ni hagas público el panel.
-
-Usa /app como raíz estática. Conserva index.html, manifest.webmanifest, sw.js, icons, logos y business-catalog.json; configura HTTPS, nombre instalable “Portal del administrador” y nombre corto “SSB Admin”. No reemplaces imágenes, contenido ni diseños. Antes de terminar, confirma la URL privada de publicación y que el PWA se pueda instalar desde un navegador Android.

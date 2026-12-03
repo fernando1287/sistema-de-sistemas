@@ -1,6 +1,6 @@
 // Service worker de Sistema SSB. Rutas relativas: funciona en la raíz del dominio o en una subcarpeta.
 const CACHE_PREFIX = "ssb-clientes-";
-const CACHE_NAME = CACHE_PREFIX + "v3";
+const CACHE_NAME = CACHE_PREFIX + "v4";
 const LEGACY_PREFIX = "ssb-app-";
 const CORE = ["./", "./index.html", "./manifest.webmanifest", "./icons/ssb-192.png", "./icons/ssb-512.png"];
 const ARTWORK = [
