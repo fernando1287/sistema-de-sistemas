@@ -1,0 +1,45 @@
+SISTEMA DE SISTEMAS — CAMBIOS DE ESTA VERSIÓN (revisión con Claude, diciembre 2026)
+
+ERRORES CORREGIDOS (las dos apps)
+- La app solo funcionaba si se publicaba en la raíz del dominio. Todas las rutas (iconos, logos,
+  manifiesto y service worker) ahora son relativas: funciona también en una subcarpeta,
+  por ejemplo en GitHub Pages (usuario.github.io/proyecto/).
+- Service worker: guardaba la página en caché clonando la respuesta tarde, lo que podía fallar
+  ("body already used") y dejar la app sin copia para usarse sin internet. Corregido.
+- Service worker del administrador: nunca borraba sus cachés viejas (buscaba otro nombre).
+  Ahora cada app tiene su propio nombre de caché y limpia las versiones anteriores.
+- Se quitó el enlace "Continuar trabajando en este proyecto", que llevaba a tu conversación
+  privada de ChatGPT y era visible para los clientes.
+- El contador decía 202 sistemas y la app mostraba 201 ("Otro negocio" no cuenta). Ahora dice 201
+  en todos lados (página, descripción y manifiesto).
+- La banda de recomendaciones siempre decía "Jardinería" aunque estuvieras en el catálogo general.
+  Ahora es genérica.
+- Logos subidos: una foto grande (varios MB) no cabía en el almacenamiento del navegador y el logo
+  se perdía al cerrar la app. Ahora se reduce automáticamente (máx. 900 px) antes de guardarse.
+
+APP PARA CLIENTES
+- En teléfono, el botón "Mi cuenta" estaba oculto y no había forma de cerrar sesión o cambiar de
+  cuenta. Ahora el círculo con las iniciales (arriba a la derecha) abre la cuenta.
+- El catálogo de logos mostraba 99 espacios vacíos ("Espacio para logo 02…"). Ahora solo muestra
+  los diseños que ya están listos.
+- NUEVO: Respaldo de datos. Al final del catálogo: "Descargar respaldo" y "Restaurar respaldo".
+  Sirve para no perder la información y para pasarla a otro teléfono (se restaura en la cuenta
+  con la que entres).
+
+CONTROL ADMINISTRATIVO
+- No había forma de borrar demostraciones: al llegar a 5 por categoría quedabas bloqueado.
+  Ahora cada demo tiene ✎ (cambiar nombre) y 🗑 (eliminar), en el menú "Demos" y en el panel.
+- Si trabajabas en un borrador sin guardar y regresabas al catálogo, al volver a entrar se creaba
+  otro borrador y el trabajo anterior desaparecía (y se quedaba ocupando espacio). Ahora el
+  borrador se conserva mientras la app esté abierta, y los datos huérfanos se limpian al iniciar.
+- Al eliminar una demo se borran también sus registros, logo y diseños.
+- En teléfono, el menú de demostraciones se salía de la pantalla. Corregido.
+- La banda de recomendaciones ya no aparece encima del panel de control.
+- "1 demos · 1 categorías" → ahora con singular/plural correcto.
+- La app funciona aunque se abra sin HTTPS (antes fallaba al crear un borrador).
+- NUEVO: Respaldo de demostraciones (Descargar / Restaurar) en el panel de control.
+- El nombre en la pantalla de inicio de iPhone ahora es "SSB Admin".
+
+AMBAS
+- La app pide al navegador guardar los datos de forma persistente, para que Android no los
+  borre cuando falte espacio.

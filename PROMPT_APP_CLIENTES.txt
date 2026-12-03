@@ -1,0 +1,7 @@
+PROMPT PARA CLOUD — SISTEMA DE SISTEMAS PARA CLIENTES
+
+Convierte el contenido de la carpeta app en una aplicación web instalable PWA, conservando el diseño, textos en español y las funciones existentes. Esta es la app regular para clientes: empieza por la pantalla de cuenta del cliente, permite elegir entre las categorías del catálogo y abrir el sistema del negocio seleccionado. Conserva los módulos, el editor de logo, Marketing, Business Plan, permisos y licencias, las vistas previas y las herramientas actuales.
+
+Mantén esta app separada del Control administrativo. No agregues los controles de operador, las demostraciones privadas ni los botones de administración. No cambies el flujo de registro/inicio de sesión de clientes ni afirmes que sus datos se sincronizan: actualmente se guardan localmente.
+
+Usa /app como raíz estática. Conserva index.html, manifest.webmanifest, sw.js, icons, logos y business-catalog.json; configura HTTPS, nombre instalable “Sistema de Sistemas” y nombre corto “Sistema SSB”. No reemplaces imágenes, categorías ni diseños. Antes de terminar, confirma la URL de publicación y que el PWA se pueda instalar desde un navegador Android.
